@@ -1,0 +1,8 @@
+Basic Git commands:
+
+git status
+git add .
+git commit -m "message"
+git push origin main
+git clone <repository url>
+git pull <repo url>
