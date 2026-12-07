@@ -1,0 +1,87 @@
+Linux
+
+Everything starts at the root
+/
+
+	Boot -- contains the kernal and system map
+	Bin -- contains the basic system binaries
+	Dev -- all the device entries
+	Etc -- can't think of any other place to put it
+	Home -- where all the users live
+	Lib -- system libraries
+	Mnt -- place to mount filesystems
+	Proc -- system information
+	Root -- the root user's home
+	Sbin -- system binaries
+	Usr -- where user accessible programs go
+	Var -- logs and such
+
+
+
+CLI
+> The command line interface
+> Bash is the most common shell
+> The CLI in Linux is quite useable
+
+Navigation
+> ls -- list files and directions
+> cd -- changes directories
+> rm -- removes files
+> Navigation switches
+	Most programs have options that you can pass to them via switches, for ex. ls -h gives you all the options that ls can take and what they do
+
+
+
+https://gist.github.com/Talha-Altair/b8a27d2b45add1dd7658fd34fa1968
+
+
+
+
+**********Linux Commands************
+
+ls - The most frequently used command in Linux to list directories
+pwd - Print working directory command in Linux
+cd - Linux command to navigate through directories
+mkdir - Command used to create directories in Linux
+mv - Move or rename files in Linux
+cp - Similar usage as mv but for copying files in Linux
+rm - Delete files or directories
+touch - Create blank/empty files
+ln - Create symbolic links (shortcuts) to other files
+cat - Display file contents on the terminal
+clear - Clear the terminal display
+echo - Print any text that follows the command
+man - Access manual pages for all Linux commands
+uname - Linux command to get basic information about the OS
+whoami - Get the active username
+tar - Command to extract and compress files in Linux
+	compress: tar -cvf compressed<foldername> <foldername>
+	extract: tar -xvf compressed<foldername>
+
+grep - Search for a string within an output
+	cat <filename> | grep <string>
+	cat <filename> | grep <string> -n  (to get the line number)
+head - Return the specified number of lines from the top
+tail - Return the specified number of lines from the bottom
+export - Export environment variables in Linux
+zip - Zip files in Linux
+unzip - Unzip files in Linux
+ssh - Secure Shell command in Linux
+service - Linux command to start and stop services
+ps - Display active processes
+kill and killall - Kill active processes by process ID or name
+df - Display disk filesystem information
+chmod - Command to change file permissions
+ifconfig - Display network interfaces and IP addresses
+curl - To fetch data from the internet
+	curl <url>
+wget - Direct download files from the internet
+	wget <url>
+ufw - Firewall command
+apt, pacman, yum, rpm - Package managers depending on the distro
+sudo - Command to escalate privileges in Linux
+alias - Create custom shortcuts for your regularly used commands
+whereis - Locate the binary, source, and manual pages for a command
+whatis - Find what a command is used for
+top - View active processes live with their system usage
+btop - similar as top but with better visuals
