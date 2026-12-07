@@ -3,7 +3,7 @@ Linux
 Everything starts at the root
 /
 
-	Boot -- contains the kernal and system map
+	Boot -- contains the kernel and system map
 	Bin -- contains the basic system binaries
 	Dev -- all the device entries
 	Etc -- can't think of any other place to put it
@@ -21,7 +21,7 @@ Everything starts at the root
 CLI
 > The command line interface
 > Bash is the most common shell
-> The CLI in Linux is quite useable
+> The CLI in Linux is quite usable
 
 Navigation
 > ls -- list files and directions
@@ -29,11 +29,6 @@ Navigation
 > rm -- removes files
 > Navigation switches
 	Most programs have options that you can pass to them via switches, for ex. ls -h gives you all the options that ls can take and what they do
-
-
-
-https://gist.github.com/Talha-Altair/b8a27d2b45add1dd7658fd34fa1968
-
 
 
 
